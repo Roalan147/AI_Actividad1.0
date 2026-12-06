@@ -2,15 +2,31 @@ using UnityEngine;
 
 public class ConductaAsesino : BaseBehaviour
 {
-    public Wander paseo;
+    [Header("Comportamientos")]
+    public BaseBehaviour paseo;
+
+    [Header("Sensores")]
     public PercepcionVisual visionVictima;
     public PercepcionVisual visionPolicia;
+    public PercepcionAuditiva audicion;
+    public MemoriaSensorial memoria;
 
-    [Min(0.1f)] public float velocidadPersecucion = 3.5f;
-    [Min(0.1f)] public float velocidadHuida = 5f;
+    [Header("Velocidades")]
+    [Min(0.1f)] public float velocidadPersecucion = 4.5f;
+    [Min(0.1f)] public float velocidadHuida = 6f;
+    [Min(0.1f)] public float velocidadInvestigacion = 3f;
+
+    [Header("Memoria de peligro")]
     [Min(0f)] public float segundosDeAlerta = 2f;
 
-    private enum Estado { Paseo, Persiguiendo, Huyendo }
+    private enum Estado
+    {
+        Paseo,
+        Persiguiendo,
+        Huyendo,
+        Investigando
+    }
+
     [SerializeField] private Estado estadoActual;
 
     private Vector3 ultimaPosicionPolicia;
@@ -18,42 +34,105 @@ public class ConductaAsesino : BaseBehaviour
 
     public override Vector3 CalcularVelocidadDeseada()
     {
-        if (paseo == null || visionVictima == null || visionPolicia == null)
+        if (paseo == null || visionVictima == null ||
+            visionPolicia == null || audicion == null ||
+            memoria == null)
+        {
             return Vector3.zero;
+        }
 
-        // Ver al policía renueva el recuerdo de dónde estaba.
-        Transform policiaVisible = visionPolicia.BuscarVisibleMasCercano(RolNPC.Policia);
-        Transform victimaVisible = visionVictima.BuscarVisibleMasCercano(RolNPC.Victima);
+        // PERCEPCIÓN VISUAL
 
-        // Cada gizmo señala al personaje detectado por su sensor.
+        Transform policiaVisible =
+            visionPolicia.BuscarVisibleMasCercano(RolNPC.Policia);
+
+        Transform victimaVisible =
+            visionVictima.BuscarVisibleMasCercano(RolNPC.Victima);
+
         visionPolicia.objetivo = policiaVisible;
         visionVictima.objetivo = victimaVisible;
 
-        if (policiaVisible != null)
+        // PERCEPCIÓN AUDITIVA
+
+        Transform policiaEscuchado =
+            audicion.BuscarSonidoMasCercano(RolNPC.Policia);
+
+        // PRIORIDAD 1: HUIR DEL POLICÍA
+
+        if (policiaVisible != null || policiaEscuchado != null)
         {
-            ultimaPosicionPolicia = policiaVisible.position;
+            Transform peligro = policiaVisible != null
+                ? policiaVisible
+                : policiaEscuchado;
+
+            ultimaPosicionPolicia = peligro.position;
+
             finAlerta = Time.time + segundosDeAlerta;
+
+            memoria.Olvidar();
         }
 
         if (Time.time <= finAlerta)
         {
             estadoActual = Estado.Huyendo;
-            Vector3 lejosDelPolicia = transform.position - ultimaPosicionPolicia;
-            lejosDelPolicia.y = 0f;
-            return lejosDelPolicia.normalized * velocidadHuida;
+
+            Vector3 direccionHuida =
+                transform.position - ultimaPosicionPolicia;
+
+            direccionHuida.y = 0f;
+
+            return direccionHuida.normalized * velocidadHuida;
         }
+
+        // PRIORIDAD 2: PERSEGUIR A LA VÍCTIMA
 
         if (victimaVisible != null)
         {
             estadoActual = Estado.Persiguiendo;
 
-            Vector3 haciaVictima = victimaVisible.position - transform.position;
-            haciaVictima.y = 0f;
+            memoria.Recordar(victimaVisible.position);
 
-            return haciaVictima.normalized * velocidadPersecucion;
+            Vector3 direccion =
+                victimaVisible.position - transform.position;
+
+            direccion.y = 0f;
+
+            return direccion.normalized * velocidadPersecucion;
         }
 
+        // PRIORIDAD 3: ESCUCHAR A LA VÍCTIMA
+
+        Transform victimaEscuchada =
+            audicion.BuscarSonidoMasCercano(RolNPC.Victima);
+
+        if (victimaEscuchada != null)
+        {
+            memoria.Recordar(victimaEscuchada.position);
+        }
+
+        // PRIORIDAD 4: INVESTIGAR LA ÚLTIMA POSICIÓN
+
+        if (memoria.TieneRecuerdo())
+        {
+            estadoActual = Estado.Investigando;
+
+            Vector3 direccion =
+                memoria.ObtenerPosicion() - transform.position;
+
+            direccion.y = 0f;
+
+            if (direccion.magnitude < 0.5f)
+            {
+                return Vector3.zero;
+            }
+
+            return direccion.normalized * velocidadInvestigacion;
+        }
+
+        // PRIORIDAD 5: PASEAR
+
         estadoActual = Estado.Paseo;
+
         return paseo.CalcularVelocidadDeseada();
     }
 }

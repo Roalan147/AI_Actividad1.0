@@ -2,8 +2,9 @@ using UnityEngine;
 
 public class ConductaVictima : BaseBehaviour
 {
-    public Wander paseo;
+    public BaseBehaviour paseo;
     public PercepcionVisual vision;
+    public PercepcionAuditiva audicion;
 
     [Min(0.1f)] public float velocidadHuida = 4f;
     [Min(0.1f)] public float distanciaSegura = 2f;
@@ -15,11 +16,23 @@ public class ConductaVictima : BaseBehaviour
 
     public override Vector3 CalcularVelocidadDeseada()
     {
-        if (paseo == null || vision == null)
+        if (paseo == null || vision == null || audicion == null)
             return Vector3.zero;
 
-        Transform asesino = vision.BuscarVisibleMasCercano(RolNPC.Asesino);
-        vision.objetivo = asesino;
+        // Percepción visual
+        Transform asesinoVisible =
+            vision.BuscarVisibleMasCercano(RolNPC.Asesino);
+
+        vision.objetivo = asesinoVisible;
+
+        // Percepción auditiva
+        Transform asesinoEscuchado =
+            audicion.BuscarSonidoMasCercano(RolNPC.Asesino);
+
+        // Prioridad a la visión sobre la audición
+        Transform asesino = asesinoVisible != null
+            ? asesinoVisible
+            : asesinoEscuchado;
 
         if (asesino != null)
         {
