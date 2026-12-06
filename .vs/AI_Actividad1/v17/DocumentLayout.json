@@ -3,6 +3,42 @@
   "WorkspaceRootPath": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\PathFollowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PathFollowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\PercepcionAuditiva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PercepcionAuditiva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ConductaPolicia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ConductaPolicia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\SensorObstaculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SensorObstaculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ObstaculoMovil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ObstaculoMovil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\SteeringMachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SteeringMachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ConductaAsesino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ConductaAsesino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\MovimientoCombinado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\MovimientoCombinado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\MemoriaSensorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\MemoriaSensorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\PercepcionVisual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PercepcionVisual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,30 +49,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\Wander.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Wander.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\SteeringMachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SteeringMachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ConductaVictima.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ConductaVictima.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ConductaPolicia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ConductaPolicia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ConductaAsesino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ConductaAsesino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\SensorObstaculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SensorObstaculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ObstaculoMovil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ObstaculoMovil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\IdentidadNPC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -50,11 +62,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 7,
+              "Title": "MovimientoCombinado.cs",
+              "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\MovimientoCombinado.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MovimientoCombinado.cs",
+              "ToolTip": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\MovimientoCombinado.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MovimientoCombinado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:47:24.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PathFollowing.cs",
+              "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\PathFollowing.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PathFollowing.cs",
+              "ToolTip": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\PathFollowing.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PathFollowing.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:35:06.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MemoriaSensorial.cs",
+              "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\MemoriaSensorial.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MemoriaSensorial.cs",
+              "ToolTip": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\MemoriaSensorial.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MemoriaSensorial.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:12:03.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PercepcionAuditiva.cs",
+              "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\PercepcionAuditiva.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PercepcionAuditiva.cs",
+              "ToolTip": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\PercepcionAuditiva.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PercepcionAuditiva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:05:32.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "IdentidadNPC.cs",
               "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\IdentidadNPC.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\IdentidadNPC.cs",
@@ -62,31 +126,30 @@
               "RelativeToolTip": "Assets\\Scripts\\IdentidadNPC.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T11:46:50.35Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-05T11:46:50.35Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 4,
               "Title": "ObstaculoMovil.cs",
               "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ObstaculoMovil.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ObstaculoMovil.cs",
               "ToolTip": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ObstaculoMovil.cs",
               "RelativeToolTip": "Assets\\Scripts\\ObstaculoMovil.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-05T11:18:17.942Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 3,
               "Title": "SensorObstaculos.cs",
               "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\SensorObstaculos.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\SensorObstaculos.cs",
               "ToolTip": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\SensorObstaculos.cs",
               "RelativeToolTip": "Assets\\Scripts\\SensorObstaculos.cs",
-              "ViewState": "AgIAAHIAAAAAAAAAAAAAAGQAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-05T10:52:04.847Z",
               "EditorCaption": ""
@@ -99,53 +162,40 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\ConductaAsesino.cs",
               "ToolTip": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ConductaAsesino.cs",
               "RelativeToolTip": "Assets\\Scripts\\ConductaAsesino.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-05T10:41:31.282Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "ConductaPolicia.cs",
               "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ConductaPolicia.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ConductaPolicia.cs",
               "ToolTip": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ConductaPolicia.cs",
               "RelativeToolTip": "Assets\\Scripts\\ConductaPolicia.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAGoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-05T10:36:54.464Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ConductaVictima.cs",
-              "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ConductaVictima.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\ConductaVictima.cs",
-              "ToolTip": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\ConductaVictima.cs",
-              "RelativeToolTip": "Assets\\Scripts\\ConductaVictima.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAFoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T10:29:53.602Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "SteeringMachine.cs",
               "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\SteeringMachine.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\SteeringMachine.cs",
               "ToolTip": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\SteeringMachine.cs",
               "RelativeToolTip": "Assets\\Scripts\\SteeringMachine.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAkwLIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-05T10:24:21.63Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 11,
               "Title": "Wander.cs",
               "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\Wander.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Wander.cs",
@@ -153,12 +203,11 @@
               "RelativeToolTip": "Assets\\Scripts\\Wander.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T10:21:06.742Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-05T10:21:06.742Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "BaseBehaviour.cs",
               "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\BaseBehaviour.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\BaseBehaviour.cs",
@@ -171,7 +220,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 9,
               "Title": "PercepcionVisual.cs",
               "DocumentMoniker": "C:\\Users\\carme\\Desktop\\AI_Actividad1\\AI_Actividad1\\Assets\\Scripts\\PercepcionVisual.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PercepcionVisual.cs",
